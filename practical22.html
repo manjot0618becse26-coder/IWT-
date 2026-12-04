@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Deploying a Static Website on GitHub Pages</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 860px; margin: 30px auto; padding: 0 16px; line-height: 1.5; }
+    h1 { color: #b71c1c; }
+    pre { background: #f4f4f4; border: 1px solid #ccc; border-radius: 6px; padding: 12px; overflow-x: auto; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Deploying a Static Website on GitHub Pages</h1>
+    <h2>Steps and Git commands</h2>
+    <pre># 1. Project folder (tested and optimised static website from Experiment 21)
+techfest/
+ |-- index.html
+ |-- css/styles.min.css
+ `-- img/ (WebP images)
+# 2. Create the repository on GitHub: New repository -&gt; name: techfest-2026 -&gt; Public -&gt; Create
+# 3. Upload the files from Git Bash / VS Code terminal
+cd techfest
+git init
+git add .
+git commit -m &quot;Initial commit: Tech Fest 2026 website&quot;
+git branch -M main
+git remote add origin https://github.com/manjotsingh/techfest-2026.git
+git push -u origin main
+# 4. Enable GitHub Pages
+# Repository -&gt; Settings -&gt; Pages -&gt; Build and deployment
+# Source : Deploy from a branch | Branch : main /(root) -&gt; Save
+# 5. After 1-2 minutes the site is live at
+# https://manjotsingh.github.io/techfest-2026/
+# 6. Verify : open the URL, test all links and check the page on mobile and desktop</pre>
+</body>
+</html>

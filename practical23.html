@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Maintenance</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 860px; margin: 30px auto; padding: 0 16px; line-height: 1.5; }
+    h1 { color: #b71c1c; }
+    pre { background: #f4f4f4; border: 1px solid #ccc; border-radius: 6px; padding: 12px; overflow-x: auto; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Website Maintenance</h1>
+    <h2>Maintenance tasks (changes)</h2>
+    <pre># ---- Maintenance tasks performed on the deployed website ----
+# 1. Update content (index.html)
+# - Tech Fest 2025 ... open till 10 March 2025
+# + Tech Fest 2026 ... registrations are now open
+# 2. Correct broken links
+# nav: events.htm -&gt; events.html nav: contct.html -&gt; contact.html
+# contact.html: images/logo.png -&gt; logo.png (file added to the repository)
+# 3. Re-run the link checker: python linkcheck.py site
+# 4. Validate HTML and CSS (W3C validator), check accessibility (alt text, labels,
+# headings, contrast) and test responsive behaviour at 1366px, 768px and 375px
+# 5. Publish the changes
+git add .
+git commit -m &quot;Maintenance: update content and fix broken links&quot;
+git push origin main</pre>
+    <h2>Link checker script (linkcheck.py)</h2>
+    <pre># linkcheck.py - finds broken local links / images in a website folder
+import os, re, sys
+
+site = sys.argv[1] if len(sys.argv) &gt; 1 else &quot;.&quot;
+pattern = re.compile(r&#x27;(?:href|src)=&quot;([^&quot;#]+)&quot;&#x27;)
+checked = broken = 0
+
+for name in sorted(os.listdir(site)):
+    if not name.endswith(&quot;.html&quot;):
+        continue
+    with open(os.path.join(site, name), encoding=&quot;utf-8&quot;) as f:
+        html = f.read()
+    for link in pattern.findall(html):
+        if link.startswith((&quot;http&quot;, &quot;mailto:&quot;, &quot;data:&quot;)):
+            continue  # skip external links
+        checked += 1
+        if not os.path.exists(os.path.join(site, link)):
+            broken += 1
+            print(f&quot;BROKEN {name:13} -&gt; {link}&quot;)
+
+print(f&quot;\nChecked {checked} local links in &#x27;{site}&#x27;: {broken} broken link(s) found.&quot;)</pre>
+</body>
+</html>

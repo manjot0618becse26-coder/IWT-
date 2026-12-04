@@ -29,8 +29,8 @@ HTML5 and CSS3 code for all 24 practicals of the Introduction to Web Technologie
 | 17 | CSS Transforms, Transitions and Keyframe Animations | practical17.html | Internal CSS |
 | 18 | Bootstrap Grid System and Utility Classes | practical18.html | Internal CSS |
 | 19 | Student Portal using Bootstrap Components | practical19.html | Internal CSS |
-| 20 | Debugging HTML and CSS using Browser Developer Tools | practical20.html, practical20_before.html | Internal CSS |
-| 21 | Cross-Browser Testing and Performance Optimization | practical21.html | practical21.css, practical21.min.css |
+| 20 | Debugging HTML and CSS using Browser Developer Tools | practical20.html Internal CSS |
+| 21 | Cross-Browser Testing and Performance Optimization | practical21.html | practical21.css|
 | 22 | Deploying a Static Website on GitHub Pages | practical22.html | Internal CSS |
 | 23 | Website Maintenance (Content Update, Link Check, Validation) | practical23.html | Internal CSS |
 | 24 | Mini Project: Complete Responsive Website | practical24.html | Internal CSS |

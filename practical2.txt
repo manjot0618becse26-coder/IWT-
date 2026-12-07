@@ -1,0 +1,14 @@
+PRACTICAL 2
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Personal Profile Webpage (HTML5 Structure, Text Formatting, Links)
+
+AIM
+---
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+HOW TO RUN
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

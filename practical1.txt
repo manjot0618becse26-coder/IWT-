@@ -1,0 +1,19 @@
+PRACTICAL 1
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Client–Server Architecture and HTTP Requests/Responses using Developer Tools
+
+AIM
+---
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+EXPLANATION
+-----------
+In client–server architecture the browser (client) sends an HTTP request to a web server, which processes it and sends back an HTTP response (status code, headers and the requested resource). The Network tab of the Developer Tools (F12) lists every request made while the page loads and lets us inspect its headers. Clicking the link sends one more request (for data.json).
+
+HOW TO RUN
+----------
+In this folder run:  python -m http.server 8000
+Then open http://localhost:8000 in Chrome, press F12 > Network and click the link.

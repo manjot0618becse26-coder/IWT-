@@ -1,0 +1,28 @@
+PRACTICAL 11
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Inline, Internal and External CSS
+
+AIM
+---
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+NOTE: index.html uses all three CSS types - inline, internal (<style>) and external (style.css).
+
+DESCRIPTION
+-----------
+A webpage is styled using three ways of applying CSS. The practical demonstrates how inline styles, an internal style sheet and an external style sheet affect the appearance of HTML elements.
+
+CONCEPTS USED
+-------------
+Inline CSS, internal CSS, external CSS, selectors, colors, units, typography, text styling.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS3, web browser, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

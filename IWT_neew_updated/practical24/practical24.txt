@@ -1,0 +1,26 @@
+PRACTICAL 24
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Mini Project: Complete Responsive Website
+
+AIM
+---
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+DESCRIPTION
+-----------
+The mini project brings together the web technologies and practices covered in the practicals. It develops a complete responsive website and applies layout, styling, component use, testing, optimization and deployment techniques.
+
+CONCEPTS USED
+-------------
+HTML5 structure, CSS3 styling, responsive design, Bootstrap, browser testing, performance optimization, website deployment.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS3, Bootstrap, web browser, code editor, testing and optimization tools, Git/GitHub (if deployed).
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

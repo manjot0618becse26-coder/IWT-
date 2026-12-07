@@ -1,0 +1,26 @@
+PRACTICAL 6
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Student Registration Form using HTML5 Form Controls
+
+AIM
+---
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+DESCRIPTION
+-----------
+A student registration form collects user information through different form controls. Text and password fields, radio buttons, checkboxes, dropdowns, text areas and buttons are arranged to make data entry clear.
+
+CONCEPTS USED
+-------------
+HTML forms, input types, labels, radio buttons, checkboxes, select/options, textarea, buttons.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS (if included), web browser, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

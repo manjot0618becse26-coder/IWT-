@@ -1,0 +1,26 @@
+PRACTICAL 18
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Bootstrap Grid System and Utility Classes
+
+AIM
+---
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+DESCRIPTION
+-----------
+A webpage layout is developed with Bootstrap's responsive grid and utility classes. The grid divides content into rows and columns, while utilities provide ready-made spacing, alignment and display styles.
+
+CONCEPTS USED
+-------------
+Bootstrap grid system, containers, rows, columns, breakpoints, responsive classes, utility classes.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS, Bootstrap, web browser, internet connection if Bootstrap is loaded from a CDN, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

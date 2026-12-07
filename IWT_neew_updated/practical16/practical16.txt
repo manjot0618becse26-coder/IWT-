@@ -1,0 +1,26 @@
+PRACTICAL 16
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : CSS Pseudo-classes and Pseudo-elements
+
+AIM
+---
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+DESCRIPTION
+-----------
+A webpage uses pseudo-classes to style elements in particular states and pseudo-elements to style or insert selected parts of an element without adding extra HTML markup.
+
+CONCEPTS USED
+-------------
+CSS pseudo-classes, hover/focus states, pseudo-elements ::before and ::after, generated content.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS3, web browser, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

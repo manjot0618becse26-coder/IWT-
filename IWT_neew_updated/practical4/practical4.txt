@@ -1,0 +1,26 @@
+PRACTICAL 4
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Course Information Webpage (Lists, Tables, Navigation)
+
+AIM
+---
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+DESCRIPTION
+-----------
+A course information webpage displays course details in an organized format. Lists present grouped topics, tables show structured information, and navigation links connect page sections.
+
+CONCEPTS USED
+-------------
+Ordered and unordered lists, nested lists, HTML tables, hyperlinks, internal navigation.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS (if included), web browser, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

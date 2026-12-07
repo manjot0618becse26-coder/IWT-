@@ -1,0 +1,26 @@
+PRACTICAL 17
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : CSS Transforms, Transitions and Keyframe Animations
+
+AIM
+---
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+DESCRIPTION
+-----------
+A website interface is enhanced with motion and visual effects. CSS transforms change element appearance or position, transitions animate property changes, and keyframes define multi-step animations.
+
+CONCEPTS USED
+-------------
+CSS transform, transition, animation, @keyframes, animation properties, hover effects.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS3, web browser, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

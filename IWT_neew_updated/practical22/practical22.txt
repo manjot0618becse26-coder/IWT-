@@ -1,0 +1,49 @@
+PRACTICAL 22
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Deploying a Static Website on GitHub Pages
+
+AIM
+---
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+DESCRIPTION
+-----------
+A static website is published using GitHub Pages. The project files are committed to a Git repository, pushed to GitHub and configured for deployment from the selected branch.
+
+CONCEPTS USED
+-------------
+Static website hosting, Git repository, commits, remote origin, branches, GitHub Pages deployment.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS, Git, GitHub, Git Bash or terminal, web browser.
+
+STEPS AND GIT COMMANDS
+----------------------
+# 1. Project folder (tested and optimised static website from Experiment 21)
+techfest/
+ |-- index.html
+ |-- css/styles.min.css
+ `-- img/ (WebP images)
+# 2. Create the repository on GitHub: New repository -> name: techfest-2026 -> Public -> Create
+# 3. Upload the files from Git Bash / VS Code terminal
+cd techfest
+git init
+git add .
+git commit -m "Initial commit: Tech Fest 2026 website"
+git branch -M main
+git remote add origin https://github.com/manjotsingh/techfest-2026.git
+git push -u origin main
+# 4. Enable GitHub Pages
+# Repository -> Settings -> Pages -> Build and deployment
+# Source : Deploy from a branch | Branch : main /(root) -> Save
+# 5. After 1-2 minutes the site is live at
+# https://manjotsingh.github.io/techfest-2026/
+# 6. Verify : open the URL, test all links and check the page on mobile and desktop
+
+HOW TO USE
+----------
+Push the files in this folder (the Exp 21 website) to your GitHub repository as described above.

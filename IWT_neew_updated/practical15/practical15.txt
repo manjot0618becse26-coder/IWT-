@@ -1,0 +1,26 @@
+PRACTICAL 15
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Responsive News Portal using Media Queries
+
+AIM
+---
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+DESCRIPTION
+-----------
+A news portal layout adapts to mobile phones, tablets and desktop screens. Relative sizing and media queries change the page layout at selected viewport breakpoints.
+
+CONCEPTS USED
+-------------
+Responsive web design, viewport, relative units, breakpoints, CSS media queries.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS3, web browser, Browser Developer Tools device emulation, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

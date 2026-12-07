@@ -1,0 +1,26 @@
+PRACTICAL 7
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : HTML5 Form Validation Attributes
+
+AIM
+---
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+DESCRIPTION
+-----------
+The registration form is enhanced with built-in HTML5 validation. Validation attributes help ensure that required fields are completed and that entered values meet specified length, range, pattern and email rules.
+
+CONCEPTS USED
+-------------
+HTML5 form validation, required, pattern, min, max, minlength, maxlength, email input, validation messages.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS (if included), web browser, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

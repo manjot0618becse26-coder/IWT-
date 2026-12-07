@@ -1,0 +1,26 @@
+PRACTICAL 14
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Responsive Food Menu using CSS Flexbox
+
+AIM
+---
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+DESCRIPTION
+-----------
+A food menu or product catalogue is arranged as a responsive set of items. Flexbox is used to control alignment, spacing, direction, wrapping and item sizing across available screen widths.
+
+CONCEPTS USED
+-------------
+CSS Flexbox, flex container, flex items, justify-content, align-items, gap, flex-direction, flex-wrap.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS3, web browser, responsive browser window, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

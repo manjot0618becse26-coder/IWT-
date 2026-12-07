@@ -1,0 +1,26 @@
+PRACTICAL 19
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Student Portal using Bootstrap Components
+
+AIM
+---
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+DESCRIPTION
+-----------
+A student portal interface is built using Bootstrap components. Navigation, forms, buttons, cards and grid classes are combined to create a consistent and responsive portal layout.
+
+CONCEPTS USED
+-------------
+Bootstrap navbar, responsive navigation, forms, buttons, cards, grid system and components.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS, Bootstrap, web browser, internet connection if Bootstrap is loaded from a CDN, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

@@ -1,0 +1,26 @@
+PRACTICAL 10
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Accessible College/Student Webpage
+
+AIM
+---
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+DESCRIPTION
+-----------
+The college/student webpage is improved so that it can be used by people with different needs. Semantic structure, labels, alternative text and keyboard-friendly controls improve accessibility.
+
+CONCEPTS USED
+-------------
+Web accessibility, semantic HTML, form labels, image alt text, keyboard navigation, accessible controls.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS, web browser, keyboard, Browser Developer Tools, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

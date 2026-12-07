@@ -1,0 +1,26 @@
+PRACTICAL 3
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Department Webpage using Semantic HTML5 Elements
+
+AIM
+---
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+DESCRIPTION
+-----------
+A department webpage organizes college information into meaningful page regions. Semantic elements make the structure clearer and help browsers and assistive technologies understand the content.
+
+CONCEPTS USED
+-------------
+Semantic HTML5 elements: header, nav, main, section, article, aside and footer; page structure.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS (if included), web browser, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

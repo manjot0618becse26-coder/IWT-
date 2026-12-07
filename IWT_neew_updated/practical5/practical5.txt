@@ -1,0 +1,26 @@
+PRACTICAL 5
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : College Event Webpage with Image, Audio and Video
+
+AIM
+---
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+DESCRIPTION
+-----------
+A college event webpage presents event information using multimedia. Images, audio and video are embedded with HTML5 elements so visitors can view and play the media in the browser.
+
+CONCEPTS USED
+-------------
+HTML5 image element, audio and video elements, media controls, source files, alternative text.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS (if included), image/audio/video files, web browser, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).

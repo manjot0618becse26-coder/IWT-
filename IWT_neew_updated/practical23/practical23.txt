@@ -1,0 +1,44 @@
+PRACTICAL 23
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Website Maintenance (Content Update, Link Check, Validation)
+
+AIM
+---
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+DESCRIPTION
+-----------
+An existing website is maintained by updating its content, correcting broken links and checking its HTML, CSS, accessibility and responsive behavior. Changes are then committed and pushed to the deployed repository.
+
+CONCEPTS USED
+-------------
+Website maintenance, content updates, broken-link checking, HTML/CSS validation, accessibility checks, responsive testing, Git commits and push.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, CSS, Python link-check script, Git, GitHub, W3C validators, web browser, terminal.
+
+MAINTENANCE TASKS
+-----------------
+# ---- Maintenance tasks performed on the deployed website ----
+# 1. Update content (index.html)
+# - Tech Fest 2025 ... open till 10 March 2025
+# + Tech Fest 2026 ... registrations are now open
+# 2. Correct broken links
+# nav: events.htm -> events.html nav: contct.html -> contact.html
+# contact.html: images/logo.png -> logo.png (file added to the repository)
+# 3. Re-run the link checker: python linkcheck.py site
+# 4. Validate HTML and CSS (W3C validator), check accessibility (alt text, labels,
+# headings, contrast) and test responsive behaviour at 1366px, 768px and 375px
+# 5. Publish the changes
+git add .
+git commit -m "Maintenance: update content and fix broken links"
+git push origin main
+
+HOW TO USE
+----------
+In this folder run:  python linkcheck.py site_before   and   python linkcheck.py site
+Open site/index.html in a browser to see the maintained website.

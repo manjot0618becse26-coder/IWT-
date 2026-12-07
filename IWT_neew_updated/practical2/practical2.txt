@@ -1,0 +1,26 @@
+PRACTICAL 2
+============================================================
+Name   : Manjot Singh
+Roll No: 2610990618
+Course : Introduction to Web Technologies (26CSE0106)
+Title  : Personal Profile Webpage (HTML5 Structure, Text Formatting, Links)
+
+AIM
+---
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+DESCRIPTION
+-----------
+A personal profile page presents basic information in a structured HTML5 document. It demonstrates headings, paragraphs, text-formatting elements, comments and hyperlinks.
+
+CONCEPTS USED
+-------------
+HTML5 document structure, headings, paragraphs, text formatting, HTML comments, anchor links.
+
+TOOLS / TECHNOLOGIES
+--------------------
+HTML5, web browser, Visual Studio Code or any text editor.
+
+HOW TO USE
+----------
+Open index.html in a web browser (double-click it, or use VS Code Live Server).
